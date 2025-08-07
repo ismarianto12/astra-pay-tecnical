@@ -1,0 +1,19 @@
+<div class="container mt-5">
+    <div class="row">
+      <div class="col-md-8 offset-md-2">
+        <h2>Create New Note</h2>
+        <form (ngSubmit)="createNote()">
+          <div class="mb-3">
+            <label for="title" class="form-label">Title</label>
+            <input type="text" class="form-control" id="title" [(ngModel)]="note.title" name="title" required>
+          </div>
+          <div class="mb-3">
+            <label for="content" class="form-label">Content</label>
+            <textarea class="form-control" id="content" rows="5" [(ngModel)]="note.content" name="content" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit</button>
+          <a routerLink="/notes" class="btn btn-secondary ms-2">Cancel</a>
+        </form>
+      </div>
+    </div>
+  </div>
